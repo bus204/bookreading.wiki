@@ -1,4 +1,4 @@
-# keybindsjson
+# keybindings.json
 ```json
 // 将键绑定放入此文件中以覆盖默认值
 [
